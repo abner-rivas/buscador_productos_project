@@ -1,0 +1,179 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f5f7;
+    color: #222;
+    padding: 20px;
+}
+
+.contenedor {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.buscador-caja {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.buscador-caja h1 {
+    font-size: 20px;
+    margin-bottom: 14px;
+}
+
+.form-busqueda {
+    display: flex;
+    gap: 10px;
+    align-items: flex-end;
+    flex-wrap: wrap;
+}
+
+.campo-grupo {
+    flex: 1;
+    min-width: 220px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+label {
+    font-size: 13px;
+    color: #555;
+}
+
+input[type="text"] {
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    width: 100%;
+}
+
+button {
+    padding: 10px 18px;
+    background-color: #2563eb;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+    background-color: #1d4ed8;
+}
+
+button:disabled {
+    background-color: #93c5fd;
+    cursor: not-allowed;
+}
+
+.historial-caja {
+    margin-top: 16px;
+}
+
+.historial-titulo {
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #444;
+}
+
+.terms-lista {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.term-badge {
+    background-color: #e5e7eb;
+    color: #222;
+    padding: 6px 12px;
+    border-radius: 16px;
+    font-size: 13px;
+}
+
+.term-badge:hover {
+    background-color: #d1d5db;
+}
+
+.mensaje {
+    margin-top: 12px;
+    font-size: 14px;
+    min-height: 20px;
+}
+
+.mensaje.error {
+    color: #b91c1c;
+}
+
+.grid-resultados {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+    gap: 16px;
+}
+
+.tarjeta {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.tarjeta-id {
+    font-size: 12px;
+    color: #666;
+}
+
+.tarjeta-img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    background-color: #f9fafb;
+    border-radius: 4px;
+}
+
+.tarjeta-titulo {
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 4px;
+}
+
+.tarjeta-precio {
+    font-size: 14px;
+    color: #15803d;
+    font-weight: bold;
+}
+
+.tarjeta-detalle {
+    font-size: 13px;
+    color: #555;
+}
+
+.paginacion {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    margin-top: 24px;
+}
+
+.paginacion[hidden] {
+    display: none;
+}
+
+.info-pagina {
+    font-size: 14px;
+    color: #444;
+}
